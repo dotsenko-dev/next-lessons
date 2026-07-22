@@ -12,6 +12,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
+      root app layout
       <body>{children}</body>
     </html>
   );
