@@ -1,3 +1,9 @@
+import { UsersComponent } from "@/components/users/UsersComponent";
+
 export default function UsersPage() {
-  return <div>Users page content</div>;
+  return (
+    <div>
+      <UsersComponent />
+    </div>
+  );
 }

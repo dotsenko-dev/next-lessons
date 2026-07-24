@@ -1,3 +1,4 @@
+import { API_ENDPOINTS } from "@/constants/api-endpoints";
 import Link from "next/link";
 
 const Menu = () => {
@@ -16,7 +17,7 @@ const Menu = () => {
       </li>
 
       <li>
-        <Link href={"/users"}>users</Link>
+        <Link href={`/${API_ENDPOINTS.USERS}`}>users</Link>
       </li>
     </ul>
   );
