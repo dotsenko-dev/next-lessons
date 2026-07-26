@@ -1,3 +1,4 @@
+import { Menu } from "@/components/menu/Menu";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -12,7 +13,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body>{children}</body>
+      <body>
+        {" "}
+        <Menu />
+        {children}
+      </body>
     </html>
   );
 }
